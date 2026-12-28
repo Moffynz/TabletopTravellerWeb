@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798476946|16361188';
+const CACHE_VERSION = '1798478609|13361213';
 /** @type {string} */
 const CACHE_PREFIX = 'Tabletop Travell-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
